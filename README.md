@@ -50,7 +50,7 @@ becomes the first one.
 ### Compilation
 
 ```
-git clone https://github.com/fica99/Push_swap
+git clone https://github.com/ficarolls/Push_swap
 cd Push_swap
 make
 ```
